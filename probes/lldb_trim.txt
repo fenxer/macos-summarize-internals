@@ -1,0 +1,8 @@
+br set -n main
+run
+br set -n "InvertedAccessor::TrimmedQuerySize(unsigned int)"
+continue
+p/x $x0
+x/4wx $x0+0x10
+p (int)$w1
+continue

@@ -1,0 +1,25 @@
+br set -n main
+run
+br set -r ".*RankedSearch.*"
+br set -n "InvertedAccessor::TrimmedQuerySize(unsigned int)"
+br set -n "InVecAccessor::TrimQueryVector(TWVector*, unsigned char*)"
+br set -n "IAQuery::ComputeTermScaleFactors()"
+br set -n "VectorHitQueue::AddHit(VectorIndex*, IADoc*, TFVector*, float, VectorScorer*, unsigned int)"
+br set -n "InvertedAccessor::TrimRankedQuery(IAQuery*)"
+br set -n "IAQuery::ComputeDocTFMaps(RankedQueryDoc*, unsigned int, TFMap**)"
+br set -n "Similarity::TermScaleFactor(TermInfo**)"
+continue
+continue
+continue
+continue
+continue
+continue
+continue
+continue
+continue
+continue
+continue
+continue
+continue
+continue
+continue

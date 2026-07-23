@@ -1,0 +1,16 @@
+# 编译产物(无扩展名二进制)
+/tools/sk_dump
+/tools/tok_dump
+probes/probe[0-9]
+probes/probe[0-9]b
+probes/probe_summary
+
+# 原始 app 包内容(版权素材, 不上传)
+/Contents/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

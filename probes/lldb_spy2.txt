@@ -1,0 +1,10 @@
+br set -n main
+run
+br set -n "VectorScorer::Score(TFVector*, Similarity*)"
+continue
+command script import /Users/fenx/Desktop/sum-anti/dump_once.py
+continue
+command script import /Users/fenx/Desktop/sum-anti/dump_once.py
+continue
+command script import /Users/fenx/Desktop/sum-anti/dump_once.py
+continue
